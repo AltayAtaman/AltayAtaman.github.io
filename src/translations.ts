@@ -107,18 +107,18 @@ export const translations = {
     },
     projectSlides: [
       {
-        id: "yiy-io",
-        tag: "Production System",
-        title: "yiy.io",
-        subtitle: "Offline-First POS & Venue Automation Platform",
-        description: "An offline-first point-of-sale and venue management system designed for cafes, restaurants, and beach venues where network reliability is critical. Built with Node.js and SQLite, the platform runs on-premises inside a standalone Windows executable (.exe), eliminating database installation overhead and cloud latency. Waitstaff connect directly to the local server over Wi-Fi via QR-code pairing from any mobile browser, routing orders to kitchen and cashier displays without relying on active internet access.",
-        tech: ["Node.js", "SQLite", "React 18", "Flutter", "WebSocket LAN", "ESC/POS", "Electron"],
+        id: "yervar",
+        tag: "Mobile App & Serverless Platform",
+        title: "YerVar",
+        subtitle: "Istanbul Real-Time Parking Availability & Crowdsourced Telemetry",
+        description: "A cross-platform Flutter mobile app (iOS & Android) and serverless AWS backend unifying municipal İSPARK live occupancy feeds, curated private parking lots, transparent hourly tariffs, citywide stadium match-day road closures, and in-app issue reporting. Built with Python FastAPI, AWS Lambda, and DynamoDB, it fuses official data with anti-spam crowdsourced reports (15-min cooldown, 45-min TTL decay) and a React admin + per-lot PIN-protected 3-state operator console with 4-hour priority overrides.",
+        tech: ["Flutter", "Dart", "Python 3", "FastAPI", "AWS DynamoDB", "AWS Lambda", "AWS SAM", "React", "TypeScript"],
         metrics: [
-          { label: "Sync Latency", value: "<5ms (LAN)" },
-          { label: "Cloud Dependency", value: "None Required" },
-          { label: "Deployment", value: "Standalone .exe" },
+          { label: "Operator Override", value: "4h PIN TTL" },
+          { label: "Crowd Decay", value: "45m TTL / 15m Cooldown" },
+          { label: "Backend", value: "AWS Lambda + DynamoDB" },
         ],
-        externalUrl: "https://AltayAtaman.github.io/yiy-io/",
+        externalUrl: "https://yervar.app/",
       },
       {
         id: "grademyjob",
@@ -133,6 +133,20 @@ export const translations = {
           { label: "Caching", value: "TTL DynamoDB" },
         ],
         externalUrl: "https://AltayAtaman.github.io/GradeMyJob/",
+      },
+      {
+        id: "yiy-io",
+        tag: "Production System",
+        title: "yiy.io",
+        subtitle: "Offline-First POS & Venue Automation Platform",
+        description: "An offline-first point-of-sale and venue management system designed for cafes, restaurants, and beach venues where network reliability is critical. Built with Node.js and SQLite, the platform runs on-premises inside a standalone Windows executable (.exe), eliminating database installation overhead and cloud latency. Waitstaff connect directly to the local server over Wi-Fi via QR-code pairing from any mobile browser, routing orders to kitchen and cashier displays without relying on active internet access.",
+        tech: ["Node.js", "SQLite", "React 18", "Flutter", "WebSocket LAN", "ESC/POS", "Electron"],
+        metrics: [
+          { label: "Sync Latency", value: "<5ms (LAN)" },
+          { label: "Cloud Dependency", value: "None Required" },
+          { label: "Deployment", value: "Standalone .exe" },
+        ],
+        externalUrl: "https://AltayAtaman.github.io/yiy-io/",
       }
     ] as ProjectSlide[],
     contact: {
@@ -237,18 +251,18 @@ export const translations = {
     },
     projectSlides: [
       {
-        id: "yiy-io",
-        tag: "Üretim Sistemi",
-        title: "yiy.io",
-        subtitle: "Çevrimdışı Kafe & Adisyon Otomasyon Platformu",
-        description: "Kafe, restoran ve plaj işletmeleri için geliştirilmiş, tamamen çevrimdışı (offline-first) çalışan masa ve adisyon otomasyon platformudur. Node.js ve yerel SQLite mimarisi üzerine kurulu sistem, tek bir taşınabilir Windows çalıştırılabilir dosyası (.exe) ile harici veritabanı veya sunucu kurulumu gerektirmeden çalışır. Garsonlar uygulama indirmeden yerel Wi-Fi ağı üzerinden QR kod okutarak bağlanır; siparişleri mutfak ve kasa ekranlarına anlık ve sıfır bulut gecikmesiyle aktarır.",
-        tech: ["Node.js", "SQLite", "React 18", "Flutter", "WebSocket LAN", "ESC/POS", "Electron"],
+        id: "yervar",
+        tag: "Mobil Uygulama & Sunucusuz Platform",
+        title: "YerVar",
+        subtitle: "İstanbul Canlı Otopark Doluluk ve Kitle Kaynaklı Telemetri Platformu",
+        description: "İstanbul genelindeki canlı İSPARK doluluk verilerini, özel otopark tarifelerini, stadyum maç günü yol kapanmalarını ve uygulama içi sorun bildirimlerini tek haritada birleştiren çapraz platform Flutter (iOS & Android) uygulamasıdır. Python FastAPI, AWS Lambda ve DynamoDB üzerine kurulu sunucusuz mimari; resmi verileri 15 dakika soğuma ve 45 dakika TTL süreli kitle kaynaklı bildirimlerle, React yönetim paneli ve 4 saat öncelikli PIN korumalı 3-durumlu operatör konsoluyla harmanlar.",
+        tech: ["Flutter", "Dart", "Python 3", "FastAPI", "AWS DynamoDB", "AWS Lambda", "AWS SAM", "React", "TypeScript"],
         metrics: [
-          { label: "Senkronizasyon", value: "<5ms (Yerel Ağ)" },
-          { label: "Bulut Bağımlılığı", value: "Yok" },
-          { label: "Dağıtım", value: "Taşınabilir .exe" },
+          { label: "Operatör Önceliği", value: "4s PIN TTL" },
+          { label: "Sürücü Bildirimi", value: "45dk TTL / 15dk Soğuma" },
+          { label: "Sunucu", value: "AWS Lambda + DynamoDB" },
         ],
-        externalUrl: "https://AltayAtaman.github.io/yiy-io/",
+        externalUrl: "https://yervar.app/",
       },
       {
         id: "grademyjob",
@@ -263,6 +277,20 @@ export const translations = {
           { label: "Önbellekleme", value: "TTL DynamoDB" },
         ],
         externalUrl: "https://AltayAtaman.github.io/GradeMyJob/",
+      },
+      {
+        id: "yiy-io",
+        tag: "Üretim Sistemi",
+        title: "yiy.io",
+        subtitle: "Çevrimdışı Kafe & Adisyon Otomasyon Platformu",
+        description: "Kafe, restoran ve plaj işletmeleri için geliştirilmiş, tamamen çevrimdışı (offline-first) çalışan masa ve adisyon otomasyon platformudur. Node.js ve yerel SQLite mimarisi üzerine kurulu sistem, tek bir taşınabilir Windows çalıştırılabilir dosyası (.exe) ile harici veritabanı veya sunucu kurulumu gerektirmeden çalışır. Garsonlar uygulama indirmeden yerel Wi-Fi ağı üzerinden QR kod okutarak bağlanır; siparişleri mutfak ve kasa ekranlarına anlık ve sıfır bulut gecikmesiyle aktarır.",
+        tech: ["Node.js", "SQLite", "React 18", "Flutter", "WebSocket LAN", "ESC/POS", "Electron"],
+        metrics: [
+          { label: "Senkronizasyon", value: "<5ms (Yerel Ağ)" },
+          { label: "Bulut Bağımlılığı", value: "Yok" },
+          { label: "Dağıtım", value: "Taşınabilir .exe" },
+        ],
+        externalUrl: "https://AltayAtaman.github.io/yiy-io/",
       }
     ] as ProjectSlide[],
     contact: {
