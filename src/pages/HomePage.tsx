@@ -691,15 +691,6 @@ export default function HomePage({
               </a>
             </div>
           </div>
-
-          {/* Persistent Footer Line */}
-          <div className="pt-6 border-t border-zinc-900 flex flex-col sm:flex-row items-center justify-between text-xs font-mono text-zinc-600 gap-4 w-full max-w-3xl mx-auto">
-            <div>© {new Date().getFullYear()} Ismail Altay Ataman. {t.contact.rights}</div>
-            <div className="flex items-center gap-2">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-              <span>{t.contact.deployed}</span>
-            </div>
-          </div>
         </section>
 
       </div>
